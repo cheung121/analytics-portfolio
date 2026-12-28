@@ -56,8 +56,8 @@ The SSH tunnel acts as a secure bridge to the database. It must be running in th
 1.  Open your **first** terminal window.
 
 2.  Run the following command to create the SSH tunnel. You will be prompted for a password.
-    ssh -L 5432:localhost:5432 cse6242_user@35.193.169.21
-3.  Enter the password `cse6242` when prompted. You will then be logged into the remote server.
+    ssh -L 5432:localhost:5432 your_ssh_user@your_ssh_host
+3.  Enter the password `your_ssh_pass` when prompted. You will then be logged into the remote server.
 
 4.  **IMPORTANT:** Leave this terminal window open and running. Do not close it. Just minimize it. This window is now holding your secure connection open.
 
@@ -73,14 +73,14 @@ This will start the local web server that hosts your interactive dashboard.
 
 3.  Set the six required environment variables for the database connection. Run these commands one by one, pressing Enter after each one. You will not see any confirmation output.
 
-    export SSH_HOST="35.193.169.251"
-    export SSH_USER="cse6242_user"
-    export SSH_PASS="cse6242"
-    export DB_USER="cse6242_user"
-    export DB_PASS="cse6242"
-    export DB_NAME="cse6242_db"
+    export SSH_HOST="your_ssh_host"
+    export SSH_USER="your_ssh_user"
+    export SSH_PASS="your_ssh_pass"
+    export DB_USER="your_db_user"
+    export DB_PASS="your_db_pass"
+    export DB_NAME="your_db_name"
     
-    (Note for Windows users: use `set` instead of `export`, e.g., `set SSH_HOST="35.193.169.251"`)
+    (Note for Windows users: use `set` instead of `export`, e.g., `set SSH_HOST="your_ssh_host"`)
 
 4.  Run the Python application:
     python app.py

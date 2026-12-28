@@ -1,6 +1,6 @@
 # Matthew Cheung
 
-**Elections Supervisor | Data Analyst**
+**Elections Supervisor, Macomb Township Clerk's Office | Data Analyst**
 
 Clinton Township, MI
 
@@ -13,8 +13,8 @@ Clinton Township, MI
 **Michigan State University** — *B.S. in Statistics, Minor in Data Science*  
 *2019 – 2023*
 
-**Georgia Institute of Technology** — *M.S. in Analytics (OMSA Program)*  
-*2024 – Present*
+**Georgia Institute of Technology** — *M.S. in Analytics (OMSA), Computational Track*  
+*2024 – 2026*
 
 ---
 
